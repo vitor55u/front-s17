@@ -1,23 +1,22 @@
-Mini-projeto 1 – RESTful (Consumo de API Externa)
-Este projeto consiste em uma página web que consulta a API OpenWeatherMap, exibindo informações climáticas como temperatura, umidade e descrição do tempo para a cidade digitada pelo usuário.
-A requisição foi feita utilizando a função fetch, que retorna dados no formato JSON.
-O tratamento de erros foi implementado para lidar com situações como cidade inexistente ou falha de conexão, garantindo que o usuário receba uma mensagem clara em vez de a aplicação simplesmente falhar. Isso é essencial para manter a aplicação confiável e a experiência do usuário positiva.
+Mini-projeto 1 – RESTful (Uso de API Externa)
+O propósito deste projeto é desenvolver uma página na internet que utilize a API OpenWeatherMap, mostrando informações meteorológicas como temperatura, umidade e clima, de acordo com a cidade que o usuário informar.
+A requisição foi feita utilizando a função fetch, que entrega os dados no formato JSON.
+Um sistema de manejo de erros foi criado para lidar com situações como cidades que não existem ou falhas na conexão, garantindo que o usuário receba uma mensagem clara ao invés de a aplicação falhar. Isso é essencial para a confiabilidade da aplicação e para uma experiência positiva do usuário.
 
 Mini-projeto 2 – WebSockets (Comunicação em Tempo Real)
-Este projeto implementa um chat em tempo real, onde mensagens enviadas por um usuário aparecem instantaneamente para todos os outros conectados.
-A comunicação foi feita usando WebSockets, que mantêm uma conexão bidirecional aberta entre cliente e servidor.
-Isso é mais eficiente do que o HTTP tradicional, pois não é necessário ficar enviando requisições repetidas (polling) para verificar se há novas mensagens. Assim, o sistema reduz o tráfego desnecessário e garante uma experiência fluida para o usuário.
-
+Este projeto desenvolve um chat em tempo real, onde as mensagens enviadas por um usuário são exibidas instantaneamente para todos os outros que estão conectados.
+A interação foi realizada através de WebSockets, que criam uma conexão constante e bidirecional entre o cliente e o servidor.
+Esse método é mais eficiente do que o tradicional HTTP, uma vez que elimina a necessidade de solicitações repetidas para conferir mensagens novas. Desse modo, o sistema reduz o tráfego desnecessário e oferece uma experiência fluida ao usuário.
 
 Mini-projeto 3 – GraphQL (Consulta Eficiente de Dados)
-Neste projeto foi utilizada a API pública Countries GraphQL para consultar informações de países.
-A consulta escrita foi:
+Neste projeto, foi utilizada a API pública Countries GraphQL para buscar informações sobre países.
+A query realizada foi:
 query {
-  country(code: "BR") {
-    name
-    capital
-    currency
-  }
+country(code: "BR") {
+name
+capital
+currency
 }
-Essa query retorna apenas os campos necessários (nome, capital e moeda) do país escolhido.
-Diferente de uma requisição REST tradicional, que poderia trazer muitos outros dados desnecessários, o GraphQL torna a consulta mais eficiente e econômica, entregando somente as informações que a aplicação realmente precisa.
+}
+Essa consulta obtém apenas os dados fundamentais (nome, capital e moeda) do país escolhido.
+Diferente de uma requisição REST tradicional, que poderia trazer uma quantidade excessiva de informações desnecessárias, o GraphQL refina a busca e a torna mais eficiente, disponibilizando somente os dados que realmente são necessários para a aplicação.
